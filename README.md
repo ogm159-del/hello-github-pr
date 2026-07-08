@@ -1,6 +1,6 @@
 # Hello GitHub
 
-A tiny practice project for lerning how to open a pull request on GitHub.
+A tiny practice project for learning how to open a pull request on GitHub.
 
 ## Usage
 
